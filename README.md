@@ -47,4 +47,3 @@ I am a **Bachelor of Information Systems** graduate (3.91/4.00 GPA) from **Unive
 * **Portfolio:** [https://portofolio-dennis.vercel.app](https://portofolio-dennis.vercel.app)
 * **Email:** [denniskurnia33@gmail.com](mailto:denniskurnia33@gmail.com)
 * **GitHub:** [https://github.com/dnniskrn12](https://github.com/dnniskrn12)
-```[cite: 1, 2, 3, 4]
