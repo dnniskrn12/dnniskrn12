@@ -8,7 +8,7 @@
 
 ### 👋 About Me
 
-I am a **Bachelor of Information Systems** graduate (3.91/4.00 GPA) from **Universitas Nusantara PGRI Kediri**, with interests in **Full-stack Web Development**, **UI/UX Design**, **Flutter**, and **Computer Vision**. I enjoy turning ideas and data into functional applications with clean user interfaces.
+I am a **Bachelor of Information Systems** graduate from **Universitas Nusantara PGRI Kediri**, with interests in **Full-stack Web Development**, **UI/UX Design**, **Flutter**, and **Computer Vision**. I enjoy turning ideas and data into functional applications with clean user interfaces.
 
 * **Current Focus:** Web development, UI/UX design, and real-time computer vision.
 * **Location:** Kediri Regency, East Java, Indonesia.
